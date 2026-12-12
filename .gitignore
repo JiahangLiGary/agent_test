@@ -1,0 +1,34 @@
+# 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+out/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 环境变量与密钥（不要把真实配置提交上去）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# 日志与临时文件
+*.log
+tmp/
+temp/
+.cache/
